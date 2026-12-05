@@ -12,3 +12,9 @@
 2. Program loyalitas, poin, dan hadiah pelanggan.
 
 Ruang lingkup ini menjadi batas awal agar kebutuhan rilis pertama tetap fokus.
+
+
+## Alasan fitur di luar lingkup
+
+- **Pengiriman makanan:** rilis pertama berfokus pada preorder dan pengambilan di stan; pengiriman membutuhkan proses operasional dan pengelolaan kurir tersendiri.
+- **Program loyalitas:** fitur poin dan hadiah belum diperlukan untuk memvalidasi alur inti transaksi, preorder, stok, dan laporan.
